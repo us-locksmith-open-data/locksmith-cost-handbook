@@ -1,11 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
-version: 1
 site:
-  title: "Locksmith Services Cost Handbook"
+  title: Locksmith Services Cost Handbook
   structure:
     - type: space
       key: space-handbook
-      title: "Locksmith Services"
+      title: Locksmith Services
       path: handbook
       default: true
       content:
